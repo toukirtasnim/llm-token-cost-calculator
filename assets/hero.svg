@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="LLM Token Cost Calculator: compare Claude, GPT and Gemini cost per request, day and month">
+  <rect width="1200" height="420" rx="24" fill="#171321"/>
+  <rect x="48" y="48" width="1104" height="324" rx="16" fill="#221a38"/>
+  <text x="84" y="128" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#ffffff">LLM Token Cost Calculator</text>
+  <text x="84" y="176" font-family="system-ui, sans-serif" font-size="26" fill="#c9bff0">Claude vs GPT vs Gemini — per request, per day, per month</text>
+  <g font-family="system-ui, sans-serif" font-size="24">
+    <rect x="84" y="216" width="320" height="104" rx="12" fill="#14301a"/>
+    <text x="108" y="260" fill="#9be3a8" font-weight="700">Cheapest</text>
+    <text x="108" y="298" fill="#ffffff">$13.50 / month</text>
+    <rect x="440" y="216" width="320" height="104" rx="12" fill="#2d2450"/>
+    <text x="464" y="260" fill="#c9bff0" font-weight="700">Same workload</text>
+    <text x="464" y="298" fill="#ffffff">2,000 in · 500 out · 1k/day</text>
+    <rect x="796" y="216" width="320" height="104" rx="12" fill="#3a1d2e"/>
+    <text x="820" y="260" fill="#f0a8c0" font-weight="700">Most expensive</text>
+    <text x="820" y="298" fill="#ffffff">$1,080.00 / month</text>
+  </g>
+</svg>
